@@ -19,7 +19,7 @@ export default function Card(props: Project) {
             </div>
             <ul className="flex gap-2.5">
                 {props.tags.map((tag: string) => (
-                    <li key={tag} className="text-brand-white text-small bg-brand-grey rounded-full px-2.5 py-0.5">{tag}</li>
+                    <li key={tag} className="text-white text-small bg-brand-grey rounded-full px-2.5 py-0.5">{tag}</li>
                 ))}
             </ul>
             <img 

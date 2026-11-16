@@ -51,7 +51,7 @@ export default function Home() {
                 </section>
                 <div className="px-2 md:px-30 py-15">
                     <section className="w-full flex flex-col items-center mb-12">
-                        <h2 className="text-header-2 mb-8">Projects</h2>
+                        <h2 id="Projects" className="text-header-2 mb-8">Projects</h2>
                         <div className="grid grid-cols-1 gap-10 w-full lg:grid-cols-2">
                             {projects.map((project) => (
                                 <Card key={project.title} {...project} />
@@ -59,16 +59,16 @@ export default function Home() {
                         </div>
                     </section>
                     <section className="w-full flex flex-col gap-8 items-center">
-                            <h2 className="text-header-2">About me</h2>
-                            <div className="flex gap-12">
-                                <div className="flex flex-col gap-4">
-                                    <p>I grew up surrounded by desktops and servers, watching my dad show off the things he built and spending hours on hardware, programming and gaming videos. That curiosity led me to Noorderpoort, where I've studied full-stack software development and now focus on Laravel. We work on our school projects in a Scrum team, where I mainly build the backend and help design the frontend.</p>
-                                    <p>For two years, I worked at MediaMarkt, repairing hardware and solving software problems for customers. It taught me to explain technical issues in plain language and to keep digging patiently until I find the root cause.</p>
-                                    <p>I'm looking for a backend internship starting in February 2027, where I can contribute to real-world projects, whether that's with Laravel, WordPress or databases.</p>
-                                    <p>Outside of tech, you'll find me bouldering with friends, playing Magic: The Gathering, hiking, or reading with a vinyl record on.</p>
-                                </div>
-                                <img src={photoSander} alt="Photo of Sander"/>
+                        <h2 id="About me" className="text-header-2">About me</h2>
+                        <div className="flex gap-8 sm:gap-12 flex-col-reverse sm:flex-row items-center">
+                            <div className="flex flex-col gap-4">
+                                <p>I grew up surrounded by desktops and servers, watching my dad show off the things he built and spending hours on hardware, programming and gaming videos. That curiosity led me to Noorderpoort, where I've studied full-stack software development and now focus on Laravel. We work on our school projects in a Scrum team, where I mainly build the backend and help design the frontend.</p>
+                                <p>For two years, I worked at MediaMarkt, repairing hardware and solving software problems for customers. It taught me to explain technical issues in plain language and to keep digging patiently until I find the root cause.</p>
+                                <p>I'm looking for a backend internship starting in February 2027, where I can contribute to real-world projects, whether that's with Laravel, WordPress or databases.</p>
+                                <p>Outside of tech, you'll find me bouldering with friends, playing Magic: The Gathering, hiking, or reading with a vinyl record on.</p>
                             </div>
+                            <img src={photoSander} alt="Photo of Sander" className="size-50 sm:size-90"/>
+                        </div>
                     </section>
                 </div>
             </main>
