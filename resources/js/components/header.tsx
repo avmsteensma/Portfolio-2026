@@ -2,10 +2,13 @@ import { useScroll } from '@/hooks/use-scroll';
 import Navigation from './navigation';
 import MobileMenu from './mobile-menu';
 
-const halfViewport = (): number => window.innerHeight * 0.4;
+const desktopQuery = window.matchMedia('(min-width: 64rem)');
+
+const heroThreshold = (): number =>
+    window.innerHeight * (desktopQuery.matches ? 0.4 : 0.25);
 
 export default function Header() {
-    const isPastHero = useScroll(halfViewport);
+    const isPastHero = useScroll(heroThreshold);
     return (
         <header className="flex justify-end fixed top-0 w-full z-10 p-1 md:p-0">
             <div
@@ -23,7 +26,7 @@ export default function Header() {
                         isPastHero ? 'text-white' : 'text-black'
                     }`}>
                 <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M5 20H35M5 10H35M5 30H35" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+                    <path d="M5 20H35M5 10H35M5 30H35" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" stroke="currentColor"/>
                 </svg>
             </button>
             <MobileMenu />

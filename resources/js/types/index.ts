@@ -1,8 +1,15 @@
 export type * from './ui';
 
+export type Tag = {
+    id: number;
+    name: string;
+}
+
 export type Project = {
+    id: number;
     title: string;
-    tags: string[];
     image: string;
-    github: string;
+    git_url: string;
+    url: string|null;
+    tags: Tag[];
 }
